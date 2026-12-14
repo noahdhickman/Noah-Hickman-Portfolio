@@ -158,9 +158,23 @@ columns.
     grid-column: 1 / -1;
 }
 
+.intro-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
 @media (min-width: 900px) {
     #projects {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .intro-layout {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .bot-project {
+        grid-column: 1 / -1;
     }
 }
 
@@ -190,4 +204,42 @@ body.light-mode {
 #theme-toggle:focus-visible {
     outline: 3px solid var(--accent-color);
     outline-offset: 3px;
+}
+
+.pc-carousel {
+    max-width: 350px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.pc-carousel img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.carousel-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.carousel-controls button:hover {
+    background-color: var(--accent-color);
+    color: var(--background-color);
+}
+
+.intro-layout figure {
+    margin: 0;
+}
+
+#about {
+    padding: 0;
+    margin: 0;
+}
+#home h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
 }

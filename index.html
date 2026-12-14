@@ -32,17 +32,20 @@
         <section id="home">
             <h1>Noah Hickman</h1>
             <p>Information Science third year student at Michigan State University</p>
-            <figure>
-                <img src="images/familypic.jpg" alt="family picture" width="500">
-                <figcaption>Here is a family picture. I am backrow second from the right.</figcaption>
-            </figure>
-        </section>
+            
+            <div class="intro-layout">
+                <figure>
+                    <img src="images/familypic.webp" alt="family picture" width="500">
+                    <figcaption>Here is a family picture. I am backrow second from the right.</figcaption>
+                </figure>
 
-        <!-- About Section -->
-        <section id="about">
-            <h2>About me</h2>
-            <p>Hi, my name is Noah Hickman. I have an interest in basically anything technology. These interests include computers, networking, and coding as a whole. I am a huge gamer which led me to have an interest in building my own computers. I enjoy competitive FPS games mainly but I will play anything. Learning new systems and being literate with computers is very important to me as a lot of my hobbies directly involve that. In the future I would like to work somewhere tech but in the nature world as I am a huge nature lover as well.</p>
+                <section id="about">
+                    <h2>About me</h2>
+                    <p>Hi, my name is Noah Hickman. I have an interest in all things technology. These interests include computers, networking, and software development. I have had two internship opportunities as a Software Engineer at Quodsi, I learned about Azure, cloud infrastructure, automation, full stack development, and networking. I am a huge gamer which led me to have an interest in building my own computers. Learning new systems and being literate with computers is very important to me as a lot of my hobbies directly involve that. In the future I would like to work somewhere in the tech space but in the nature world as I am a huge nature lover as well.</p>
+                </section>
+            </div>
         </section>
+        
 
         <!-- Projects Section -->
         <section id="projects">
@@ -61,14 +64,35 @@
                 <h3>Custom PC Building and Upgrades</h3>
                 <p>I have been building and upgrading custom computers since 2020. This includes selecting compatible parts, installing parts, troubleshooting issues, and optimizing systems for performance. I have two personal computers which are a homelab/game server computer and then of course my gaming computer. I have not done any actual homelab projects just game servers but I have a few in mind that I want to do. I have helped my friends all build their own PCs so that we can all play games together. My gaming pc is the first picture and my homelab is the second. The one after that is my friends that I built.</p>
                 
-                <img src="images/gamingpc.JPG" alt="gaming pc" width="250" >
-                <img src="images/serverpc.jpg" alt="server pc" width="300" >
+                <img src="images/gamingpc.webp" alt="gaming pc" width="250" >
+                <img src="images/serverpc.webp" alt="server pc" width="300" >
 
                 <h4>Friend's PCs:</h4>
-                <figure>
-                    <img src="images/averypc.jpg" alt="friends pc" width="300" >
-                </figure>
+
+                <div class="pc-carousel">
+                    <figure>
+                        <img id="pc-image" src="images/averypc.webp"
+                            alt="freind's avery pc" width="300">
+                        <figcaption id="pc-caption">Avery's PC</figcaption>
+                    </figure>
+
+                    <div class="carousel-controls">
+                        <button id="prev-pc" type="button" aria-label="Previous PC">←</button>
+                        <span id="pc-counter" aria-live="polite">1 / 1 </span>
+                        <button id="next-pc" type="button" aria-label="Next PC">→</button>
+                    </div>
+                </div>
+
             </article>
+            
+            <!-- Project 3 -->
+            <article class="bot-project">
+                <h3>Multi-Agent AI Automation with OpenClaw through Discord</h3>
+
+                <h4>Overview</h4>
+                <p>I configured multiple agents using OpenClaw to help automate tasks that pertained to work, school, and then just my personal hobbies/projects. I integrated all of the agents into Discord so that I could communicate with all of them on one platform. I created three different agents. Alfred who was strong with assisting with the other bots and general tasks. Seedling who would scrape information off of the internet and then process it and send me a chat with whatever I prompted it to scrape. Lastly there was Gayatri, named after one of my bosses, and this bots job was to assist with automated web testing for whenever I would make a website. The most challenging part of this was definitely getting them into the Discord server and working. Such as seeing individual messages and then responding to these messages. This project gave me hands on learning with AI automation, software integration, and just troubleshooting interconnected systems. I use these agents for a variety of my everyday mundane tasks. I do not have any sort of way to screenshot this project because it is all on my mac mini which is not with me at the moment.</p>
+            </article>
+        
 
         </section>
 
